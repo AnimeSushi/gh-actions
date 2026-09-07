@@ -1,13 +1,13 @@
 
-[![GitHub stars](https://img.shields.io/github/stars/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/stargazers) 
-[![GitHub forks](https://img.shields.io/github/forks/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/network) 
-[![GitHub release](https://img.shields.io/github/v/release/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/releases/)
-[![Github All Releases](https://img.shields.io/github/downloads/Representaciones-Pedraja/gh-actions/total.svg)](https://github.com/Representaciones-Pedraja/gh-actions/releases/)
-[![Github issues](https://img.shields.io/github/issue/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/issues)
+[![GitHub stars](https://img.shields.io/github/stars/AnimeSushi/gh-actions)](https://github.com/AnimeSushi/gh-actions/stargazers) 
+[![GitHub forks](https://img.shields.io/github/forks/AnimeSushi/gh-actions)](https://github.com/AnimeSushi/gh-actions/network) 
+[![GitHub release](https://img.shields.io/github/v/release/AnimeSushi/gh-actions)](https://github.com/AnimeSushi/gh-actions/releases/)
+[![Github All Releases](https://img.shields.io/github/downloads/AnimeSushi/gh-actions/total.svg)](https://github.com/AnimeSushi/gh-actions/releases/)
+[![Github issues](https://img.shields.io/github/issue/AnimeSushi/gh-actions)](https://github.com/AnimeSushi/gh-actions/issues)
 
-# GitHub Actions para Representaciones Pedraja
+# GitHub Actions para AnimeSushi
 
-Este repositorio contiene flujos de trabajo de GitHub Actions específicos para automatizar diversas tareas en los proyectos de Representaciones Pedraja.
+Este repositorio contiene flujos de trabajo de GitHub Actions específicos para automatizar diversas tareas en los proyectos de Representaciones AnimeSushi.
 
 ## Flujos de trabajo disponibles
 
